@@ -16,7 +16,7 @@ class _ProductPageState extends State<ProductPage> {
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: ListView(
-        children : [
+        children: [
           Card(
             child: ListTile(
               title: const Text('Kulkas'),

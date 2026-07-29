@@ -5,7 +5,12 @@ class ProductDetail extends StatefulWidget {
   final String namaProduk;
   final int harga;
 
-  ProductDetail({this.kodeProduk = '', this.namaProduk = '', this.harga = 0, super.key});
+  ProductDetail({
+    this.kodeProduk = '',
+    this.namaProduk = '',
+    this.harga = 0,
+    super.key,
+  });
 
   @override
   State<ProductDetail> createState() => _ProductDetailState();

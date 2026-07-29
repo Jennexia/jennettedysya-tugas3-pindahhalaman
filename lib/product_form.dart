@@ -9,7 +9,6 @@ class ProductForm extends StatefulWidget {
 }
 
 class ProductFormState extends State<ProductForm> {
-
   final _kodeProdukTextBoxController = TextEditingController();
   final _namaProdukTextBoxController = TextEditingController();
   final _hargaProdukTextBoxController = TextEditingController();
@@ -37,7 +36,7 @@ class ProductFormState extends State<ProductForm> {
   _textboxKodeProduk() {
     return TextField(
       decoration: const InputDecoration(labelText: 'Kode Produk'),
-      controller: _kodeProdukTextBoxController, 
+      controller: _kodeProdukTextBoxController,
     );
   }
 
@@ -58,7 +57,7 @@ class ProductFormState extends State<ProductForm> {
 
   _tombolSimpan() {
     return ElevatedButton(
-      child: const Text('Simpan'), 
+      child: const Text('Simpan'),
       onPressed: () {
         String kodeProduk = _kodeProdukTextBoxController.text;
         String namaProduk = _namaProdukTextBoxController.text;
@@ -75,7 +74,6 @@ class ProductFormState extends State<ProductForm> {
           ),
         );
       },
-    ); 
+    );
   }
 }
-
